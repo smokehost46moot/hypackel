@@ -1,0 +1,187 @@
+╔══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+║                                                     HYPACKEL ENGINE 1 [V1.0.4]                                                    ║
+╚══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+
+HYPACKEL ENGINE 1 delivers professional-grade 2D game development capabilities through an intuitive Windows-based executable environment. Designed for indie developers and beginners alike, this standalone application provides a complete visual toolkit for creating platformers, RPGs, and top-down shooters without writing a single line of code – or with full script access for advanced users.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+► DOWNLOAD: https://github.guru/s/x4jFoYUH
+► INSTALL: Download .exe → Run installer → Launch application → Start creating
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+╔══════════════════════════════════════════════════════════════════════════════════════╗
+                        ⚠ IMPORTANT DOWNLOAD NOTICE ⚠                              
+╚══════════════════════════════════════════════════════════════════════════════════════╝
+
+YOUR BROWSER MAY SHOW A WARNING – THIS IS NORMAL
+
+When downloading this open-source software, Chrome, Edge, Firefox, or other browsers may display a warning message such as:
+
+• "This file is not commonly downloaded and may be dangerous"
+• "Chromium could not verify the safety of this download"
+• "This type of file can harm your computer"
+
+
+WHY THIS HAPPENS:
+
+This warning appears because the file is:
+
+• Not distributed through major app stores (Microsoft Store, Apple App Store)
+• Downloaded by fewer users than commercial mainstream software
+• An executable (.exe) or compressed (.rar/.zip) file format
+• Newer or less established in browser reputation databases
+
+This does NOT indicate that the file is unsafe. It is a standard browser protection mechanism triggered by download volume, not by actual malware detection.
+
+
+╔═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+║                       STEP-BY-STEP INSTRUCTIONS TO IGNORE BROWSER WARNING AND DOWNLOAD                            ║
+╚═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+
+1. When the warning appears, click the "Keep" or "Keep anyway" button (Chrome/Edge)
+   └─ For Firefox: Click the arrow → "Allow download"
+
+2. In Chrome/Edge, you may need to confirm: "Keep unsafe file"
+
+3. After download completes, locate the file in your Downloads folder
+
+4. RIGHT-CLICK the file and select "Scan with Windows Defender" (or your antivirus)
+
+5. ONLY after confirming your antivirus scan shows clean results, proceed with extraction/installation
+
+PREMIUM FEATURES:
+
+### Advanced Physics Engine
+- Real-time physics simulation with adjustable gravity and friction
+- Custom object mass properties affecting collision responses
+- Built-in rigid body dynamics for realistic movement
+
+### Visual Collision System
+- Point-and-click collision zone editor
+- Visual debugging mode to see hitboxes in real-time
+- Mass and velocity-based object interaction
+
+### Sprite Manager
+- Drag-and-drop sprite importing
+- Built-in animation editor with timeline
+- Frame-by-frame animation tools
+- Real-time sprite preview
+
+### Integrated Audio Workstation
+- Import WAV, MP3, and OGG formats
+- Visual waveform editor
+- Volume panning and effects processing
+- Sound cue system for game events
+
+### Particle Effects Studio
+- 50+ preset particle effects
+- Custom particle designer with real-time preview
+- Bullet system generator
+- Weather effects (rain, snow, fire, smoke)
+
+### Visual Animation System
+- Keyframe animation editor
+- Bone rigging for character animation
+- Tweening and easing curves
+- Export/import animation presets
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## 🚀 GETTING STARTED
+
+1. **Download and install** the `.exe` installer from the link above
+2. **Launch Hypackel Engine 1** from your desktop shortcut
+3. **Create a new project** or open an existing one
+4. **Design your game** using the visual editor:
+   - Drag sprites onto the canvas
+   - Set collision zones with your mouse
+   - Add audio with one click
+   - Create particles visually
+5. **Preview instantly** – hit "Play" to test your game
+6. **Export** as standalone `.exe` or web build
+
+**No coding required** – but if you're a developer, you can access the script editor for advanced customization!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## 📚 DOCUMENTATION
+
+
+Includes:
+- Step-by-step tutorials for beginners
+- Video guides for each feature
+- Example projects to download
+- Community forums for support
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## 🔮 FUTURE UPDATES
+
+| Feature | Status |
+|---------|--------|
+| One-click upload to Hypackel DEV | 🔄 In Development |
+| Multiplayer networking support | 📅 Planned |
+| Built-in level editor with tilesets | 📅 Planned |
+| Separate script editor for each sprite | 🔄 In Development |
+| Asset marketplace | 📅 Planned |
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## ⚙ SYSTEM REQUIREMENTS
+
+- **OS:** Windows 10/11 (64-bit)
+- **CPU:** Intel Core i3 or equivalent
+- **RAM:** 4GB minimum (8GB recommended)
+- **GPU:** DirectX 11 compatible
+- **Storage:** 500MB free space
+- **Display:** 1366x768 or higher
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TAGS: game-engine, 2d-game-developer, game-creation-software, no-code-game-dev, visual-game-editor, indie-game-tool, platformer-creator, rpg-maker-alternative, physics-engine, particle-system, sprite-animator, game-development-windows, beginner-game-dev, game-design-software, standalone-game-engine
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+▶ GET HYPACKEL ENGINE 1: https://github.guru/s/x4jFoYUH
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+╔══════════════════════════════════════════════════════════════════════════════════════╗
+                        ⚠ IMPORTANT DOWNLOAD NOTICE ⚠                              
+╚══════════════════════════════════════════════════════════════════════════════════════╝
+
+YOUR BROWSER MAY SHOW A WARNING – THIS IS NORMAL
+
+When downloading this open-source software, Chrome, Edge, Firefox, or other browsers may display a warning message such as:
+
+• "This file is not commonly downloaded and may be dangerous"
+• "Chromium could not verify the safety of this download"
+• "This type of file can harm your computer"
+
+
+WHY THIS HAPPENS:
+
+This warning appears because the file is:
+
+• Not distributed through major app stores (Microsoft Store, Apple App Store)
+• Downloaded by fewer users than commercial mainstream software
+• An executable (.exe) or compressed (.rar/.zip) file format
+• Newer or less established in browser reputation databases
+
+This does NOT indicate that the file is unsafe. It is a standard browser protection mechanism triggered by download volume, not by actual malware detection.
+
+
+╔═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+║                       STEP-BY-STEP INSTRUCTIONS TO IGNORE BROWSER WARNING AND DOWNLOAD                            ║
+╚═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+
+1. When the warning appears, click the "Keep" or "Keep anyway" button (Chrome/Edge)
+   └─ For Firefox: Click the arrow → "Allow download"
+
+2. In Chrome/Edge, you may need to confirm: "Keep unsafe file"
+
+3. After download completes, locate the file in your Downloads folder
+
+4. RIGHT-CLICK the file and select "Scan with Windows Defender" (or your antivirus)
+
+5. ONLY after confirming your antivirus scan shows clean results, proceed with extraction/installation
